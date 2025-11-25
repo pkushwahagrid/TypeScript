@@ -39,7 +39,7 @@ const heroPower: Array<number> = [];
 //User defined type
 type User = {
   name: string;
-  active: Boolean;
+  active: boolean;
 };
 const userPower: User[] = [];
 userPower.push({ name: "pradeep", active: true });

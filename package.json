@@ -1,5 +1,15 @@
 {
   "dependencies": {
     "typescript": "^5.8.3"
+  },
+  "devDependencies": {
+    "eslint": "^8.46.0",
+    "@typescript-eslint/parser": "^6.6.0",
+    "@typescript-eslint/eslint-plugin": "^6.6.0",
+    "eslint-config-airbnb": "^19.0.4"
+  },
+  "scripts": {
+    "lint": "eslint . --ext .ts,.tsx,.js --ignore-path .eslintignore",
+    "lint:fix": "eslint . --ext .ts,.tsx,.js --ignore-path .eslintignore --fix"
   }
 }

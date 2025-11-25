@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+lib/
+*.tsbuildinfo
+.eslintcache
+coverage/
+.next/
+.parcel-cache/
+/*.min.js
+*.d.ts
+*.log
+.env*
