@@ -11,3 +11,7 @@ users = ["pradeep", "Kushwaha"];
 var userRole = "admin";
 userRole = "guest";
 console.log(userRole);
+
+// use vars so linter doesn't mark unused
+console.log("age current value:", age);
+console.log("users current value:", users.join(", "));

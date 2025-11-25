@@ -1,5 +1,5 @@
 //we can assign string numbers etc using any
-let age: any = 10;
+let age: string | number = 10;
 age = "10";
 age = 10;
 
@@ -13,3 +13,7 @@ users = ["pradeep", "Kushwaha"];
 let userRole: "admin" | "guest" | "editor" = "admin";
 userRole = "guest";
 console.log(userRole);
+
+// use vars so lint doesn't mark them unused
+console.log("age current value:", age);
+console.log("users current value:", users.join(", "));

@@ -3,13 +3,15 @@
     "typescript": "^5.8.3"
   },
   "devDependencies": {
-    "eslint": "^8.46.0",
-    "@typescript-eslint/parser": "^6.6.0",
-    "@typescript-eslint/eslint-plugin": "^6.6.0",
-    "eslint-config-airbnb": "^19.0.4"
+    "@typescript-eslint/eslint-plugin": "^8.48.0",
+    "@typescript-eslint/parser": "^8.48.0",
+    "eslint": "^8.57.0",
+    "eslint-config-airbnb": "^19.0.4",
+    "tslint": "^5.20.1"
   },
   "scripts": {
     "lint": "eslint . --ext .ts,.tsx,.js --ignore-path .eslintignore",
-    "lint:fix": "eslint . --ext .ts,.tsx,.js --ignore-path .eslintignore --fix"
+    "lint:fix": "eslint . --ext .ts,.tsx,.js --ignore-path .eslintignore --fix",
+    "tslint": "npm run lint"
   }
 }

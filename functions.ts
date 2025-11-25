@@ -4,14 +4,15 @@ function add(a: number, b: number): number {
 console.log(add(10, 12));
 
 //functions with object
-function createUser({ name: string, active: boolean }) {
-  console.log();
+function createUser({ name, active }: { name: string; active: boolean }) {
+  console.log("createUser -> name:", name, "active:", active);
 }
 createUser({ name: "pradeep", active: true });
 
 //returning object
-function createSome(): {} {
-  return {};
+function createSome(): object {
+  // return a simple object to avoid banned `{}` type
+  return { created: true };
 }
 createSome();
 
@@ -36,6 +37,8 @@ console.log(heros);
 
 //arrays with numbers
 const heroPower: Array<number> = [];
+heroPower.push(9001);
+console.log("heroPower:", heroPower);
 //User defined type
 type User = {
   name: string;
